@@ -31,12 +31,10 @@ Out of scope (v1):
 Users can create and manage trips as containers for locations and travel options.
 
 ### Functional Requirements
-- FR0 – Create and manage trips (Trip CRUD)
-- FR12 - Manage trip settings
-
-### Related GitHub Issues
 - [#1](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/1) FR0 – Create and manage trips
 - [#22](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/22) FR12 - Manage trip settings 
+
+### Related GitHub Issues
 - [#9](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/9) INF0 – Establish domain/service architecture
 
 ---
@@ -46,10 +44,6 @@ Users can create and manage trips as containers for locations and travel options
 Users can create, edit, reorder, and remove locations within a trip.
 
 ### Functional Requirements
-- FR1 – Create and manage locations (Location CRUD)
-- FR7 - Prioritize and order locations
-
-### Related GitHub Issues
 - [#2](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/2) FR1 – Location CRUD
 - [#17](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/17) FR7 - Prioritize and order locations
 
@@ -60,10 +54,6 @@ Users can create, edit, reorder, and remove locations within a trip.
 Users can save travel guides, blogs, and other URLs and associate them with a specific location.
 
 ### Functional Requirements
-- FR2 – Bookmark CRUD by location
-- FR8 - Categorize and search bookmarks
-
-### Related GitHub Issues
 - [#3](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/3) FR2 – Bookmark CRUD
 - [#18](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/18) FR8 - Categorize and search bookmarks
 
@@ -74,10 +64,6 @@ Users can save travel guides, blogs, and other URLs and associate them with a sp
 Users can store and compare flight options for each location.
 
 ### Functional Requirements
-- FR3 – FlightOption CRUD + selection
-- FR9 - Track last-checked metadata
-
-### Related GitHub Issues
 - [#4](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/4) FR3 – FlightOption CRUD
 - [#19](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/19) FR9 - Track last-checked metadata
 
@@ -88,12 +74,9 @@ Users can store and compare flight options for each location.
 Users can store and compare lodging options for each location.
 
 ### Functional Requirements
-- FR4 – LodgingOption CRUD + selection
-- FR10 - Store lodging attributes useful for decision-making
-
-### Related GitHub Issues
 - [#5](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/5) FR4 – LodgingOption CRUD
 - [#20](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/20) FR10 - Store lodging attributes useful for decision-making
+
 ---
 
 ## UC6 – Budget Reporting
@@ -101,11 +84,6 @@ Users can store and compare lodging options for each location.
 Users can view total projected trip cost and per-location breakdown.
 
 ### Functional Requirements
-- FR5a – Cost assumptions per location
-- FR5 – Budget summary calculation
-- FR11 - Export budget summary
-
-### Related GitHub Issues
 - [#7](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/7) FR5a – Cost assumptions
 - [#6](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/6) FR5 – Budget summary
 - [#21](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/21) FR11 - Export budget summary
@@ -117,10 +95,6 @@ Users can view total projected trip cost and per-location breakdown.
 Users can define a total trip budget and receive warnings when projected costs exceed it.
 
 ### Functional Requirements
-- FR6 – Budget constraint enforcement
-- FR13 – Show remaining budget and what-if impact of selections 
-
-### Related GitHub Issues
 - [#8](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/8) FR6 – Budget constraints
 - [#23](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/23) FR13 – Show remaining budget and what-if impact of selections 
 
@@ -129,18 +103,18 @@ Users can define a total trip budget and receive warnings when projected costs e
 # Nonfunctional Requirements
 
 ## Reliability
-- NFR1 – Persistence reliability
-- NFR5 – Data integrity
+- [#10](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/10) NFR1 – Persistence reliability
+- [#14](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/14) NFR5 – Data integrity
 
 ## Performance
-- NFR2 – Budget calculation performance
+- [#11](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/11) NFR2 – Budget calculation performance
 
 ## Maintainability
-- NFR3 – Layered architecture enforcement
-- NFR7 – Extensibility of cost categories
+- [#12](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/12) NFR3 – Layered architecture enforcement
+- [#16](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/16) NFR7 – Extensibility of cost categories
 
 ## Testability
-- NFR4 – Unit-testable services
+- [#13](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/13) NFR4 – Unit-testable services
 
 See corresponding GitHub issues for detailed acceptance criteria.
 
