@@ -31,6 +31,7 @@ Out of scope (v1):
 Users can create and manage trips as containers for locations and travel options.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** A trip container is foundational. No other use case functions without it.
 
 ### Functional Requirements
@@ -47,6 +48,7 @@ Users can create and manage trips as containers for locations and travel options
 Users can create, edit, reorder, and remove locations within a trip.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** Organizing destinations is central to the planning workflow described in the scenario.
 
 
@@ -61,6 +63,7 @@ Users can create, edit, reorder, and remove locations within a trip.
 Users can save travel guides, blogs, and other URLs and associate them with a specific location.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** Ava's frustration explicitly includes scattered research, which this addresses.
 
 
@@ -75,6 +78,7 @@ Users can save travel guides, blogs, and other URLs and associate them with a sp
 Users can store and compare flight options for each location.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** Capturing and comparing travel options is core to decision making.
 
 ### Functional Requirements
@@ -88,6 +92,7 @@ Users can store and compare flight options for each location.
 Users can store and compare lodging options for each location.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** Lodging is a primary trip cost and planning component.
 
 ### Functional Requirements
@@ -101,6 +106,7 @@ Users can store and compare lodging options for each location.
 Users can view total projected trip cost and per-location breakdown.
 
 **Priority:** MVP (Must)
+
 **Reasoning:** Budget visibility directly addresses the scenario's end-of-day frustration.
 
 ### Functional Requirements
@@ -115,6 +121,7 @@ Users can view total projected trip cost and per-location breakdown.
 Users can define a total trip budget and receive warnings when projected costs exceed it.
 
 **Priority:** Should
+
 **Reasoning:** Budget enforcement enhances decision support but is not strictly required to organize and calculate costs.
 
 
