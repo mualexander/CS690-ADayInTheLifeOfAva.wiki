@@ -45,9 +45,11 @@ Users can create, edit, reorder, and remove locations within a trip.
 
 ### Functional Requirements
 - FR1 – Create and manage locations (Location CRUD)
+- FR7 - Prioritize and order locations
 
 ### Related GitHub Issues
 - #2 FR1 – Location CRUD
+- #17 FR7 - Prioritize and order locations
 
 ---
 
@@ -57,9 +59,11 @@ Users can save travel guides, blogs, and other URLs and associate them with a sp
 
 ### Functional Requirements
 - FR2 – Bookmark CRUD by location
+- FR8 - Categorize and search bookmarks
 
 ### Related GitHub Issues
 - #3 FR2 – Bookmark CRUD
+- #18 FR8 - Categorize and search bookmarks
 
 ---
 
@@ -69,9 +73,11 @@ Users can store and compare flight options for each location.
 
 ### Functional Requirements
 - FR3 – FlightOption CRUD + selection
+- FR9 - Track last-checked metadata
 
 ### Related GitHub Issues
 - #4 FR3 – FlightOption CRUD
+- #19 FR9 - Track last-checked metadata
 
 ---
 
@@ -81,10 +87,11 @@ Users can store and compare lodging options for each location.
 
 ### Functional Requirements
 - FR4 – LodgingOption CRUD + selection
+- FR10 - Store lodging attributes useful for decision-making
 
 ### Related GitHub Issues
 - #5 FR4 – LodgingOption CRUD
-
+- #20 FR10 - Store lodging attributes useful for decision-making
 ---
 
 ## UC6 – Budget Reporting
@@ -94,10 +101,12 @@ Users can view total projected trip cost and per-location breakdown.
 ### Functional Requirements
 - FR5a – Cost assumptions per location
 - FR5 – Budget summary calculation
+- FR11 - Export budget summary
 
 ### Related GitHub Issues
 - #7 FR5a – Cost assumptions
 - #6 FR5 – Budget summary
+- #21 FR11 - Export budget summary
 
 ---
 
