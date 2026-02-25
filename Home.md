@@ -118,9 +118,11 @@ Users can define a total trip budget and receive warnings when projected costs e
 
 ### Functional Requirements
 - FR6 – Budget constraint enforcement
+- FR13 – Show remaining budget and what-if impact of selections 
 
 ### Related GitHub Issues
 - #8 FR6 – Budget constraints
+- #23 FR13 – Show remaining budget and what-if impact of selections 
 
 ---
 
