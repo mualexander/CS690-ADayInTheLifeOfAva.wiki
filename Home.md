@@ -35,7 +35,7 @@ Users can create and manage trips as containers for locations and travel options
 - FR12 - Manage trip settings
 
 ### Related GitHub Issues
-- #1 FR0 – Create and manage trips
+- mualexander/CS690-ADayInTheLifeOfAva#1 FR0 – Create and manage trips
 - #22 FR12 - Manage trip settings 
 - #9 INF0 – Establish domain/service architecture
 
