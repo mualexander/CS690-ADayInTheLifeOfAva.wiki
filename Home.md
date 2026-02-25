@@ -36,8 +36,8 @@ Users can create and manage trips as containers for locations and travel options
 
 ### Related GitHub Issues
 - [#1](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/1) FR0 – Create and manage trips
-- #22 FR12 - Manage trip settings 
-- #9 INF0 – Establish domain/service architecture
+- [#22](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/22) FR12 - Manage trip settings 
+- [#9](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/9) INF0 – Establish domain/service architecture
 
 ---
 
@@ -50,8 +50,8 @@ Users can create, edit, reorder, and remove locations within a trip.
 - FR7 - Prioritize and order locations
 
 ### Related GitHub Issues
-- #2 FR1 – Location CRUD
-- #17 FR7 - Prioritize and order locations
+- [#2](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/2) FR1 – Location CRUD
+- [#17](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/17) FR7 - Prioritize and order locations
 
 ---
 
@@ -64,8 +64,8 @@ Users can save travel guides, blogs, and other URLs and associate them with a sp
 - FR8 - Categorize and search bookmarks
 
 ### Related GitHub Issues
-- #3 FR2 – Bookmark CRUD
-- #18 FR8 - Categorize and search bookmarks
+- [#3](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/3) FR2 – Bookmark CRUD
+- [#18](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/18) FR8 - Categorize and search bookmarks
 
 ---
 
@@ -78,8 +78,8 @@ Users can store and compare flight options for each location.
 - FR9 - Track last-checked metadata
 
 ### Related GitHub Issues
-- #4 FR3 – FlightOption CRUD
-- #19 FR9 - Track last-checked metadata
+- [#4](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/4) FR3 – FlightOption CRUD
+- [#19](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/19) FR9 - Track last-checked metadata
 
 ---
 
@@ -92,8 +92,8 @@ Users can store and compare lodging options for each location.
 - FR10 - Store lodging attributes useful for decision-making
 
 ### Related GitHub Issues
-- #5 FR4 – LodgingOption CRUD
-- #20 FR10 - Store lodging attributes useful for decision-making
+- [#5](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/5) FR4 – LodgingOption CRUD
+- [#20](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/20) FR10 - Store lodging attributes useful for decision-making
 ---
 
 ## UC6 – Budget Reporting
@@ -106,9 +106,9 @@ Users can view total projected trip cost and per-location breakdown.
 - FR11 - Export budget summary
 
 ### Related GitHub Issues
-- #7 FR5a – Cost assumptions
-- #6 FR5 – Budget summary
-- #21 FR11 - Export budget summary
+- [#7](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/7) FR5a – Cost assumptions
+- [#6](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/6) FR5 – Budget summary
+- [#21](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/21) FR11 - Export budget summary
 
 ---
 
@@ -121,8 +121,8 @@ Users can define a total trip budget and receive warnings when projected costs e
 - FR13 – Show remaining budget and what-if impact of selections 
 
 ### Related GitHub Issues
-- #8 FR6 – Budget constraints
-- #23 FR13 – Show remaining budget and what-if impact of selections 
+- [#8](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/8) FR6 – Budget constraints
+- [#23](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/issues/23) FR13 – Show remaining budget and what-if impact of selections 
 
 ---
 
