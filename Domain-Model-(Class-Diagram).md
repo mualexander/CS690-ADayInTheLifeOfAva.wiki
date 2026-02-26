@@ -14,28 +14,28 @@ This class diagram serves as the foundational design artifact for implementing t
 
 This model is based on the following assumptions about system scope and behavior:
 
-1. **Single-user system (v1)**
+1. **Single-user system (v1):**
   The system does not currently support multi-user collaboration or shared trips.
 
-2. **Trips are the root aggregate**
+2. **Trips are the root aggregate:**
   All other entities exist within the context of a Trip and do not exist independently.
 
-3. **Locations represent destinations within a trip**
+3. **Locations represent destinations within a trip:**
   Each location belongs to exactly one trip.
 
-4. **Travel options are candidate selections**
+4. **Travel options are candidate selections:**
   Flights and lodging options represent possible choices and are not confirmed bookings.
 
-5. **Flight options represent point-to-point travel**
+5. **Flight options represent point-to-point travel:**
   A flight is modeled with explicit FromAirportCode and ToAirportCode values rather than full itinerary modeling.
 
-6. **Cost assumptions are per-location**
+6. **Cost assumptions are per-location:**
   Daily food, activity, and transit costs are estimated per location and multiplied by a defined number of days.
 
-7. **Budget settings are optional**
+7. **Budget settings are optional:**
   A trip may or may not have a defined total budget.
 
-8. **Enumerations represent domain meaning**
+8. **Enumerations represent domain meaning:**
   PriorityLevel and RatingLevel reflect business concepts rather than storage-specific types.
 
 ## Diagram(s)
