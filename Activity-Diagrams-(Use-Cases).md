@@ -10,6 +10,10 @@ UC1
 
 <img width="807" height="788" alt="CS690 Ava UC1" src="https://github.com/user-attachments/assets/8fb3edce-93f9-4fe0-bfd2-738d654a3d32" />
 
+UC3
+
+<img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/e86443e5-5627-4a9a-a066-3a511a33bde6" />
+
 
 UC6
 
