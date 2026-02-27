@@ -1,4 +1,4 @@
-# Architecture (Excalidraw)
+# Architecture
 
 ## Purpose
 
