@@ -12,7 +12,8 @@ UC1
 
 UC3
 
-<img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/e86443e5-5627-4a9a-a066-3a511a33bde6" />
+<img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/b686a90e-7f82-44e7-bd0e-d0720b050247" />
+
 
 
 UC6
