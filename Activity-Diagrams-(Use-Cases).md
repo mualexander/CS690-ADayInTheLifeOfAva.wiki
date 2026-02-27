@@ -2,7 +2,35 @@
 
 ## Purpose
 
+The purpose of the activity diagrams is to model the dynamic behavior of the Travel Planning System for each defined use case. While the domain model captures structural relationships between entities, the activity diagrams illustrate:
+* The sequence of user and system actions
+* Validation and decision logic
+* Alternate flows and error handling
+* Lifecycle transitions of key entities
+
+Each activity diagram represents a single use case and demonstrates how user interactions are translated into system behavior.
+
 ## Assumptions
+
+The activity diagrams are based on the following assumptions:
+1. **Single active trip context:**
+The system operates within a single active trip. Most workflows assume an active trip must exist before operations can proceed.
+
+2. **User-driven interactions:**
+All workflows begin with an explicit user action (e.g., selecting a trip, entering data, submitting a form).
+
+3. **Synchronous validation:**
+Validation steps (e.g., checking required fields, validating URLs or dates) occur immediately upon submission of user input.
+
+4. **Error conditions terminate or loop:**
+* Validation errors loop back to the relevant input step.
+* Context errors (e.g., no active trip) terminate the activity.
+
+5. **Selection semantics:**
+Travel options and lodging options can be marked as selected. Newly created options are marked selected by default.
+
+6. **Single-user execution model:**
+Concurrency and race conditions are not modeled in these diagrams.
 
 ## Diagram(s)
 
@@ -39,3 +67,12 @@ UC7
 
 
 ## Notes / design decisions
+
+#### Error Handling Strategy
+
+Two types of error handling are modeled:
+* **Recoverable validation errors:** These loop back to the relevant input step.
+
+* **Context errors:** These terminate the activity (e.g., no active trip).
+
+This distinction reflects realistic system behavior.
