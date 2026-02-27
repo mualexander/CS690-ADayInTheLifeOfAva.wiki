@@ -24,7 +24,9 @@ UC4
 <img width="859" height="718" alt="CS690 Ava UC4" src="https://github.com/user-attachments/assets/8163a409-ec4b-4785-84a1-c2b1cd77a27b" />
 
 
-UC5 - Work in progress
+UC5
+
+<img width="859" height="718" alt="CS690 Ava UC5" src="https://github.com/user-attachments/assets/d9d025ec-b823-475b-a17d-4d4acfccb1bc" />
 
 
 UC6
