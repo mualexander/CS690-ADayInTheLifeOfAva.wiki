@@ -10,7 +10,7 @@ Unlike the architecture diagram, this prototype focuses on user-facing structure
 
 <img width="776" height="787" alt="cs690_ava_prototype" src="https://github.com/user-attachments/assets/28031a84-9272-4c81-9c7c-a5a6819012f2" />
 
-Note: Arrows are bi-directional because navigating through the menu systems will always allow one to navigate back.
+Arrows represent navigational flow between screens. All screens allow returning to the previous level via a back option.
 
 ## Notes / Design Decisions
 
