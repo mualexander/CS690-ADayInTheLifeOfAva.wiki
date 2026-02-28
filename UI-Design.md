@@ -32,7 +32,7 @@ For travel and lodging options, the selected option is clearly indicated.
 <img width="974" height="656" alt="cs690_ava_ui" src="https://github.com/user-attachments/assets/5d30d72f-dc84-4476-a4cc-a7291491d691" />
 
 
-## Notes / design decisions
+## Notes / Design Decisions
 
 1. **Menu-Driven Navigation:**
 The console UI uses a structured menu-driven approach to simplify navigation and reduce user input errors.
