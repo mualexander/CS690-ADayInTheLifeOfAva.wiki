@@ -66,7 +66,7 @@ UC7
 <img width="809" height="788" alt="CS690 Ava UC7" src="https://github.com/user-attachments/assets/a16f7068-398a-492d-a10a-b1613dd8041e" />
 
 
-## Notes / design decisions
+## Notes / Design Decisions
 
 #### Error Handling Strategy
 
