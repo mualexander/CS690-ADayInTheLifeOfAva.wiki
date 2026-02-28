@@ -38,7 +38,7 @@ Version 1 persistence will be file-backed (e.g., JSON or similar serialized stor
 <img width="814" height="933" alt="cs690_ava_architecture" src="https://github.com/user-attachments/assets/cc0df7dc-ee84-44ca-9a96-3ce32c482cc4" />
 
 
-## Notes / design decisions
+## Notes / Design Decisions
 
 1. **UI Layer is replaceable:**
 The UI layer is responsible only for user interaction (collecting input, displaying output) and delegates all business operations to the application/service layer. This keeps UI concerns separate and allows future UI implementations without redesigning core logic.
