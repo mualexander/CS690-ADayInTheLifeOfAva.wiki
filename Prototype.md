@@ -6,7 +6,7 @@ The prototype provides a high-level conceptual sketch of the Travel Planning Sys
 
 Unlike the architecture diagram, this prototype focuses on user-facing structure rather than internal layering.
 
-## Diagram
+## Diagram(s)
 
 <img width="776" height="787" alt="cs690_ava_prototype" src="https://github.com/user-attachments/assets/28031a84-9272-4c81-9c7c-a5a6819012f2" />
 
