@@ -44,7 +44,7 @@ This model is based on the following assumptions about system scope and behavior
 
 Original diagram created in Visual Paradigm Online
 
-## Notes / design decisions
+## Notes / Design Decisions
 
 Flight modeling was simplified to be associated with the location that is the destination. This keeps the system within scope though a more robust implementation would have a model that represents separate flight legs, layovers, etc.
 
