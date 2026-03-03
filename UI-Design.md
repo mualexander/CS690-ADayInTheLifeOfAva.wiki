@@ -29,7 +29,7 @@ For travel and lodging options, the selected option is clearly indicated.
 
 ## Diagram(s)
 
-<img width="974" height="656" alt="cs690_ava_ui" src="https://github.com/user-attachments/assets/5d30d72f-dc84-4476-a4cc-a7291491d691" />
+<img width="969" height="656" alt="cs690_ava_ui" src="https://github.com/user-attachments/assets/d9809e64-6ade-4d64-a5b0-865ea0c0096f" />
 
 
 ## Notes / Design Decisions
