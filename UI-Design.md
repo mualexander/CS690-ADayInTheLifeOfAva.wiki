@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This illustrates how users interact with the Travel Planning System to accomplish the defined use cases. The UI design complements the activity diagrams by demonstrating:
+This section illustrates how users interact with the Travel Planning System to accomplish the defined use cases. The UI design complements the activity diagrams by demonstrating:
 
 * How user actions trigger system workflows
 * How information is displayed and updated
@@ -38,7 +38,7 @@ For travel and lodging options, the selected option is clearly indicated.
 The console UI uses a structured menu-driven approach to simplify navigation and reduce user input errors.
 
 2. **Clear Context Display:**
-Each screen prominently displays the active trip and/or active location to reinforce context.
+Each screen prominently displays the active trip and/or active stay to reinforce context.
 
 3. **Immediate Feedback:**
 Validation errors are displayed immediately and users are returned to the relevant input step.
@@ -50,4 +50,7 @@ For the menu driven navigation, common keys were used:
 * "Q" always means "Back" or "Quit"
 * "S" always means "Select"
 
-When there is a list of numbered items (Trips, Bookmarks, etc.), the user picks an action and then picks the number they are acting on.
+When a list of numbered items is displayed (e.g., trips, stays, bookmarks), the user selects an action first and then selects the corresponding item number.
+
+5. **Stay-centric Navigation:**
+Most interactions occur within the context of a Stay, reflecting the domain model’s distinction between Place and Stay.
