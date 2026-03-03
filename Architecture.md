@@ -2,15 +2,12 @@
 
 ## Purpose
 
-This defines the high-level structure of the Travel Planning System and establish clear separation of responsibilities across layers. The architecture is designed to:
+This section defines the high-level structure of the Travel Planning System and establishes clear separation of responsibilities across layers. The architecture is designed to:
 
-Keep the UI thin and replaceable (console in v1, other UIs later)
-
-Centralize use case orchestration in application services
-
-Keep the domain model independent of UI and persistence concerns
-
-Abstract persistence behind repository interfaces to support testability and future storage changes
+- Keep the UI thin and replaceable (console in v1, other UIs later)
+- Centralize use case orchestration in application services
+- Keep the domain model independent of UI and persistence concerns
+- Abstract persistence behind repository interfaces to support testability and future storage changes
 
 This architecture provides a maintainable foundation that aligns with the domain model and the activity diagrams for each use case.
 
@@ -25,17 +22,17 @@ The system is initially designed for a single user and does not include collabor
 Version 1 will use a console UI to capture inputs and display outputs. The UI layer is intentionally isolated to allow future replacement (GUI or web UI) without impacting business logic.
 
 3. **Layered architecture with controlled dependencies:**
-Dependencies flow from higher-level layers to lower-level layers (UI → Services → Domain). The domain model does not depend on UI or persistence implementations.
+Dependencies flow from higher-level layers to lower-level layers (UI → Services → Domain → Infrastructure). The domain model does not depend on UI or persistence implementations.
 
 4. **Repository pattern for persistence:**
-Data access is performed through repository interfaces (e.g., ITripRepository, ILocationRepository). Concrete repository implementations are provided by the infrastructure layer.
+Data access is performed through repository interfaces (e.g., ITripRepository, IStayRepository, IPlaceRepository). Concrete repository implementations are provided by the infrastructure layer.
 
 5. **File storage in v1:**
 Version 1 persistence will be file-backed (e.g., JSON or similar serialized storage). This supports persistence reliability requirements without introducing database complexity.
 
 ## Diagram(s)
 
-<img width="814" height="933" alt="cs690_ava_architecture" src="https://github.com/user-attachments/assets/cc0df7dc-ee84-44ca-9a96-3ce32c482cc4" />
+<img width="814" height="926" alt="cs690_ava_arch" src="https://github.com/user-attachments/assets/9884adae-03c6-4e03-b81b-b65022c5f39b" />
 
 
 ## Notes / Design Decisions
@@ -44,14 +41,14 @@ Version 1 persistence will be file-backed (e.g., JSON or similar serialized stor
 The UI layer is responsible only for user interaction (collecting input, displaying output) and delegates all business operations to the application/service layer. This keeps UI concerns separate and allows future UI implementations without redesigning core logic.
 
 2. **Application Services orchestrate use cases:**
-Application services (TripService, LocationService, BookmarkService, TravelOptionService, BudgetService) implement the workflows modeled in the activity diagrams. They handle:
+Application services (TripService, StayService, PlaceService, BookmarkService, TravelOptionService, BudgetService) implement the workflows modeled in the activity diagrams. They handle:
 * Context validation (e.g., active trip exists)
 * Input validation (e.g., URL format, dates)
 * Business rule enforcement (e.g., selection behavior, budget checks)
 * Coordination between domain objects and repositories
 
 3. **Domain Model is persistence-agnostic:**
-The domain layer contains entities, enumerations, and core domain rules (Trip, Location, TravelOption, etc.). It is designed to remain independent of storage and UI technologies, enabling reuse and easier testing.
+The domain layer contains entities, enumerations, and core domain rules (Trip, Stay, Place, TravelOption, etc.). It is designed to remain independent of storage and UI technologies, enabling reuse and easier testing.
 
 4. **Repository interfaces enforce dependency inversion:**
 Repository interfaces are defined above the infrastructure layer, ensuring the application and domain logic depend on abstractions rather than concrete persistence details. This improves:
