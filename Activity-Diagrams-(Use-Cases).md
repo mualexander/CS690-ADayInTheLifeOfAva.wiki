@@ -43,7 +43,7 @@ Most detailed planning actions (bookmarks, travel options, cost assumptions) occ
 
 ### UC2 – Manage Stays
 
-<img width="692" height="546" alt="CS690 Ava UC2" src="https://github.com/user-attachments/assets/a99040c4-b0cc-41ab-aeee-a2cacfca024e" />
+<img width="692" height="652" alt="CS690 Ava UC2" src="https://github.com/user-attachments/assets/47324637-e292-4f8e-900d-f19ca6541208" />
 
 
 ### UC3 – Save Research Links by Stay
