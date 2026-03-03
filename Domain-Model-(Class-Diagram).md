@@ -70,3 +70,5 @@ Monetary values use the decimal type to preserve precision in financial calculat
 Stay days and lodging nights are treated as derived values computed from date ranges rather than stored attributes, reducing redundancy and preventing data inconsistency.
 
 The introduction of Place and Stay refines the earlier Location model to support repeated visits to the same location within a single trip and more accurate duration-based budgeting.
+
+Bookmarks are associated with a specific Stay. Cross-stay aggregation (e.g., suggesting bookmarks for the same Place across trips) can be implemented via queries over stays that reference the same Place.
