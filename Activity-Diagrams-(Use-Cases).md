@@ -52,8 +52,7 @@ Most detailed planning actions (bookmarks, travel options, cost assumptions) occ
 
 ### UC4 – Track Flight Options
 
-<img width="859" height="718" alt="CS690 Ava UC4" src="https://github.com/user-attachments/assets/8163a409-ec4b-4785-84a1-c2b1cd77a27b" />
-
+<img width="859" height="718" alt="CS690 Ava UC4 (1)" src="https://github.com/user-attachments/assets/97ca9872-1452-4165-af8b-75a0877499b4" />
 
 ### UC5 – Track Lodging Options
 
