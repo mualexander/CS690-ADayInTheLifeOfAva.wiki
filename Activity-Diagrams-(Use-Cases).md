@@ -48,7 +48,7 @@ Most detailed planning actions (bookmarks, travel options, cost assumptions) occ
 
 ### UC3 – Save Research Links by Stay
 
-<img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/b686a90e-7f82-44e7-bd0e-d0720b050247" />
+<img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/0f3c17d8-a29c-4d80-b049-de46ae5d8116" />
 
 ### UC4 – Track Flight Options
 
