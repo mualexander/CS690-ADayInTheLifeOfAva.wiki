@@ -22,7 +22,7 @@ This model is based on the following assumptions about system scope and behavior
 
 3. **Stays represent destinations within a trip:**
   Each Stay belongs to exactly one trip.
-  Each Stay has start and end days and is associated with a single Place.
+  Each Stay has a start date and end date and is associated with exactly one Place.
 
 4. **Travel options are candidate selections:**
   Flights and lodging options represent possible choices and are not confirmed bookings.
@@ -31,7 +31,7 @@ This model is based on the following assumptions about system scope and behavior
   A flight is modeled with explicit FromAirportCode and ToAirportCode values rather than full itinerary modeling.
 
 6. **Cost assumptions are per-stay:**
-  Daily food, activity, and transit costs are estimated per stay and multiplied by a defined number of days.
+  Daily food, activity, and transit costs are estimated per stay and multiplied by the derived number of stay days (calculated from StartDate and EndDate).
 
 7. **Budget settings are optional:**
   A trip may or may not have a defined total budget.
@@ -39,8 +39,8 @@ This model is based on the following assumptions about system scope and behavior
 8. **Enumerations represent domain meaning:**
   PriorityLevel and RatingLevel reflect business concepts rather than storage-specific types.
 
-9. **Place references a unique real world location**
-  A Trip may visit the same Place more than once through different days, like going from SFO to London, then going to Lisbon for two days before coming back to London for another few days before flying home.
+9. **Place represents a unique real-world location independent of any specific trip:**
+  A Trip may visit the same Place multiple times through different Stays (e.g., traveling from London to Lisbon and later returning to London before flying home).
 
 ## Diagram(s)
 
@@ -53,7 +53,7 @@ Original diagram created in Visual Paradigm Online
 
 Flight modeling was simplified to be associated with the stay that is the destination. This keeps the system within scope though a more robust implementation would have a model that represents separate flight legs, layovers, etc.
 
-Composition relationships are used to represent lifecycle ownership. For example, Stay cannot exist without a Trip, and TravelOptions cannot exist without a Stay.
+Composition is used to represent lifecycle ownership. For example, a Stay cannot exist without a Trip, and TravelOptions cannot exist independently of a Stay.
 
 CostAssumption and BudgetSetting together provide the necessary inputs to support projected budget calculation and constraint enforcement.
 
@@ -67,3 +67,6 @@ Three domain specific types were implemented for: PriorityLevel, RatingLevel, an
 
 Monetary values use the decimal type to preserve precision in financial calculations.
 
+Stay days and lodging nights are treated as derived values computed from date ranges rather than stored attributes, reducing redundancy and preventing data inconsistency.
+
+The introduction of Place and Stay refines the earlier Location model to support repeated visits to the same location within a single trip and more accurate duration-based budgeting.
