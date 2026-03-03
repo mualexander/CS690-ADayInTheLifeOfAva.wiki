@@ -57,6 +57,8 @@ Composition relationships are used to represent lifecycle ownership. For example
 
 CostAssumption and BudgetSetting together provide the necessary inputs to support projected budget calculation and constraint enforcement.
 
+Cost assumptions apply per Stay day; a day trip (Days=1) will include food/activities/transit without requiring lodging.
+
 TravelOption is modeled as an abstract class to reduce duplication and enforce consistent behavior across FlightOption and LodgingOption.
 
 Tagging was implemented through an association class to allow for a many-to-many relationship.
