@@ -56,7 +56,7 @@ Most detailed planning actions (bookmarks, travel options, cost assumptions) occ
 
 ### UC5 – Track Lodging Options
 
-<img width="859" height="718" alt="CS690 Ava UC5" src="https://github.com/user-attachments/assets/d9d025ec-b823-475b-a17d-4d4acfccb1bc" />
+<img width="859" height="718" alt="CS690 Ava UC5 (2)" src="https://github.com/user-attachments/assets/5915c6eb-08b3-43e0-8e79-07ca7f6a75c0" />
 
 
 ### UC6 – Budget Reporting
