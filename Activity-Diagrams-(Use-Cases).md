@@ -8,7 +8,7 @@ The purpose of the activity diagrams is to model the dynamic behavior of the Tra
 * Alternate flows and error handling
 * Lifecycle transitions of key entities
 
-Each activity diagram represents a single use case and demonstrates how user interactions are translated into system behavior.
+Each activity diagram represents a single use case and demonstrates how user interactions are translated into system behavior within the context of an active Trip and, where applicable, a specific Stay.
 
 ## Assumptions
 
@@ -32,18 +32,21 @@ Travel options and lodging options can be marked as selected. Newly created opti
 6. **Single-user execution model:**
 Concurrency and race conditions are not modeled in these diagrams.
 
+7. **Stay-centric operations:**
+Most detailed planning actions (bookmarks, travel options, cost assumptions) occur within the context of a selected Stay.
+
 ## Diagram(s)
 
 ### UC1 - Manage Trips
 
 <img width="807" height="788" alt="CS690 Ava UC1" src="https://github.com/user-attachments/assets/8fb3edce-93f9-4fe0-bfd2-738d654a3d32" />
 
-### UC2 – Manage Locations
+### UC2 – Manage Stays
 
 <img width="692" height="546" alt="CS690 Ava UC2" src="https://github.com/user-attachments/assets/a99040c4-b0cc-41ab-aeee-a2cacfca024e" />
 
 
-### UC3 – Save Research Links by Location
+### UC3 – Save Research Links by Stay
 
 <img width="692" height="834" alt="CS690 Ava UC3" src="https://github.com/user-attachments/assets/b686a90e-7f82-44e7-bd0e-d0720b050247" />
 
@@ -67,6 +70,17 @@ Concurrency and race conditions are not modeled in these diagrams.
 
 
 ## Notes / Design Decisions
+
+#### Consistent Flow Structure
+
+All activity diagrams follow a consistent structure:
+1. User initiates action
+2. System validates context (active trip and/or stay)
+3. System validates input
+4. System performs state change
+5. System displays updated state
+
+This consistency improves readability and traceability across use cases.
 
 #### Error Handling Strategy
 
