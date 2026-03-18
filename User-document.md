@@ -9,6 +9,8 @@ The initial release of the travel planning application can be downloaded [here](
 
 There is a zip file with all of the files needed for this release if you choose not to clone and build from the repository.
 
+### Run the application from archive
+
 To run the application from the zip file, unzip the contents of the archive and from that directory, run:
 ```
 dotnet TravelPlanner.Cli.dll
