@@ -1,11 +1,11 @@
-# CS690-ADayInTheLifeOfAva Travel Planning System
+# User Document
 
 ## Release v1
 
 ### Download
 
 The initial release of the travel planning application can be downloaded [here](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/releases/tag/v1
-)
+), under the "Assets" section.
 
 ## TravelPlanner CLI
 
