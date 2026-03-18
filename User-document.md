@@ -7,6 +7,13 @@
 The initial release of the travel planning application can be downloaded [here](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/releases/tag/v1
 ), under the "Assets" section.
 
+There is a zip file with all of the files needed for this release if you choose not to clone and build from the repository.
+
+To run the application from the zip file, unzip the contents of the archive and from that directory, run:
+```
+dotnet TravelPlanner.Cli.dll
+```
+
 ## TravelPlanner CLI
 
 TravelPlanner CLI is a console-based application for planning trips, tracking expenses, and evaluating travel options including:
