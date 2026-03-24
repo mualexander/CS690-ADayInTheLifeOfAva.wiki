@@ -81,7 +81,9 @@ Multiple options can be selected:
 
 ### Notes on Date and Time format
 
-When dates are used (Stay definition, Lodging options) or date and time is used (Flight options), the ISO format of "YYYY-MM-DD HH:MM" is used (without the hours and minutes if only date is required). So to enter February 3rd, 2026, one would use:
+When dates are used (Stay definition, Lodging options) or date and time is used (Flight options), the ISO format of "YYYY-MM-DD HH:MM" is used (without the hours and minutes if only date is required).
+
+For example, to enter February 3rd, 2026, one would use:
 ```
 2026-02-03
 ```
