@@ -1,21 +1,5 @@
 # User Document
 
-## Release v1
-
-### Download
-
-The initial release of the travel planning application can be downloaded [here](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/releases/tag/v1
-), under the "Assets" section.
-
-There is a zip file with all of the files needed for this release if you choose not to clone and build from the repository.
-
-### Run the application from archive
-
-To run the application from the zip file, unzip the contents of the archive and from that directory, run:
-```
-dotnet TravelPlanner.Cli.dll
-```
-
 ## TravelPlanner CLI
 
 TravelPlanner CLI is a console-based application for planning trips, tracking expenses, and evaluating travel options including:
@@ -29,38 +13,12 @@ It supports budgeting by combining:
 * actual expenses
 * selected travel options (flights + lodging)
 
-## Getting Started
-### Prerequisites
-* .NET 10 SDK
-* Windows / macOS / Linux
-
-### Check install:
-```
-dotnet --version
-```
-### Build the project
-From the solution root:
-```
-dotnet build
-```
-
-### Run the application
-```
-dotnet run --project TravelPlanner.Cli
-```
-
-### Data storage
-
-The app stores data in:
-```
-data/trips.json
-```
-
-Created automatically on first run. It is safe to delete if you want a fresh start
 
 ### How to Use
 
 The app is menu-driven.
+
+Navigating through the menus is done by using up and down arrow keys and pressing "Enter" or "Return" to perform the selected action.
 
 Main Menu
 → Select or create a Trip
@@ -75,32 +33,33 @@ Main Menu
 
 Add flight options with:
 
+* URL
 * route
 * times
 * optional price
-* URL
 
 Mark a flight as selected to include it in the plan
 
-Update price → automatically updates "last checked"
+Update price will automatically update "last checked"
 
-Note that the intent was to have flights associated with the stay that is the flights destination. So flights from SFO to Narita would be kept under a stay for Tokyo.
+Note that the intent was to have flights associated with the stay that is the flights destination. So flights from SFO (San Francisco airport) to NRT (Narita airport in Tokyo) would be kept under a stay for Tokyo.
 
 ### Lodging Options
 
 Add lodging options with:
+* URL
 * property name
 * dates
 * optional price
-* URL
 
 Mark selected lodging to include in budget
 
 ### Budgeting
 
 The app calculates:
-* Expenses → actual spend
-* Selected travel options → planned cost
+* Expenses
+* Flight costs
+* Lodging costs
 * Total planned cost
 * Remaining budget
 
@@ -110,13 +69,38 @@ Displayed at:
 
 ### Notes on Selection
 
-“Select” in menus = navigate to details
+"Select" for flight and lodging options mark them for inclusing in the trip budget.
 
-“Mark selected” = include in trip plan and budget
+For comparison purposes, one might want to have multiple flight or lodging options recorded but only one selected.
+
+"Deselect" removes the selected attribute from the given flight or lodging option.
 
 Multiple options can be selected:
 * multiple flights (multi-leg trips)
 * multiple lodgings (split stays)
+
+### Screenshots
+#### Main Menu
+![tp1 1-main_menu](https://github.com/user-attachments/assets/e16a727e-eff9-45ee-a1a0-a91f2e1c0688)
+
+#### Trip Menu
+![tp1 1-trip_menu](https://github.com/user-attachments/assets/ec2b7f96-ad44-4c8f-a511-7d6879110e0b)
+
+#### Stay Menu
+![tp1 1-stay_menu](https://github.com/user-attachments/assets/6fbba60b-bc42-4e03-afd2-15e053a63835)
+
+#### Expenses Menu
+![tp1 1-expenses_menu](https://github.com/user-attachments/assets/8b6e4d39-7f65-40f4-bfca-5ba3088e287c)
+
+#### Bookmarks Menu
+![tp1 1-bookmarks_menu](https://github.com/user-attachments/assets/3dbb2ff2-9b43-4183-9f52-b487b61dc4f0)
+
+#### Flights Menu
+![tp1 1-flights_menu](https://github.com/user-attachments/assets/c548f893-da78-4285-a072-6f884a7097ba)
+
+#### Lodging Menu
+![tp1 1-lodging_menu](https://github.com/user-attachments/assets/8c4e15af-74b2-418d-879c-8fc74564fea8)
+
 
 ### Running Tests
 ```
