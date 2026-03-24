@@ -93,6 +93,8 @@ For example, to enter February 3rd, 2026, one would use:
 2026-02-03 13:35
 ```
 
+Also note that a space is used to separate the date and the time (not a "T" as in ISO 8601).
+
 ### Screenshots
 #### Main Menu
 ![tp1 1-main_menu](https://github.com/user-attachments/assets/e16a727e-eff9-45ee-a1a0-a91f2e1c0688)
