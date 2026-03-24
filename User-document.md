@@ -79,6 +79,18 @@ Multiple options can be selected:
 * multiple flights (multi-leg trips)
 * multiple lodgings (split stays)
 
+### Notes on Date and Time format
+
+When dates are used (Stay definition, Lodging options) or date and time is used (Flight options), the ISO format of "YYYY-MM-DD HH:MM" is used (without the hours and minutes if only date is required). So to enter February 3rd, 2026, one would use:
+```
+2026-02-03
+```
+
+...and if one wanted to specify 1:35pm on that day, they would use:
+```
+2026-02-03 13:35
+```
+
 ### Screenshots
 #### Main Menu
 ![tp1 1-main_menu](https://github.com/user-attachments/assets/e16a727e-eff9-45ee-a1a0-a91f2e1c0688)
