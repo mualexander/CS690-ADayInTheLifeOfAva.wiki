@@ -8,9 +8,9 @@ There is a zip file with all of the files needed for this release if you choose 
 
 ### Run the application from archive
 
-To run the application from the zip file, unzip the contents of the archive and from that directory, run:
+To run the application from the zip file, unzip the contents of the archive and from that directory, and on Windows run:
 ```
-TravelPlanner.Cli
+./TravelPlanner.Cli
 ```
 
 ## Getting Started
