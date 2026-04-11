@@ -113,25 +113,25 @@ Doing so will provide a default value for Flights and will also show a price per
 
 ### Screenshots
 #### Main Menu
-![tp1 1-main_menu](https://github.com/user-attachments/assets/95955526-651a-4b44-9df1-bf7141515447)
+![tp1 1-main_menu](https://github.com/user-attachments/assets/fdfc28cc-e25b-4ed2-9325-9a30c63816b1)
 
 #### Trip Menu
-![tp1 1-trip_menu](https://github.com/user-attachments/assets/ec2b7f96-ad44-4c8f-a511-7d6879110e0b)
+![tp1 1-trip_menu](https://github.com/user-attachments/assets/09dc4daf-930c-43c8-aa65-8a1741a0f82c)
 
 #### Stay Menu
-![tp1 1-stay_menu](https://github.com/user-attachments/assets/6fbba60b-bc42-4e03-afd2-15e053a63835)
+![tp1 1-stay_menu](https://github.com/user-attachments/assets/2fc1d10c-3bf0-4d2e-b26d-d33058d9c27a)
 
 #### Expenses Menu
-![tp1 1-expenses_menu](https://github.com/user-attachments/assets/8b6e4d39-7f65-40f4-bfca-5ba3088e287c)
+![tp1 1-expenses_menu](https://github.com/user-attachments/assets/77011ca1-f46d-4349-95c8-c57b90978c10)
 
 #### Bookmarks Menu
-![tp1 1-bookmarks_menu](https://github.com/user-attachments/assets/3dbb2ff2-9b43-4183-9f52-b487b61dc4f0)
+![tp1 1-bookmarks_menu](https://github.com/user-attachments/assets/5836b09a-d8e9-4a7a-a8f0-8d817cde8ba1)
 
 #### Flights Menu
-![tp1 1-flights_menu](https://github.com/user-attachments/assets/98caa39e-5bc6-4799-9cda-eaa4e249e721)
+![tp1 1-flights_menu](https://github.com/user-attachments/assets/8ddc0ccb-9ad2-4322-b4a3-a90fee57ac29)
 
 #### Lodging Menu
-![tp1 1-lodging_menu](https://github.com/user-attachments/assets/cf8506b1-1d8c-4c0e-b7c3-3e18244415fa)
+![tp1 1-lodging_menu](https://github.com/user-attachments/assets/2859aebb-5e72-40f2-9fa4-9aa3ebc4251a)
 
 #### Budget Warning
 <img width="1384" height="628" alt="Budget Warning Example" src="https://github.com/user-attachments/assets/48ed64cc-264e-4fe6-83d4-f653da1ca11c" />
