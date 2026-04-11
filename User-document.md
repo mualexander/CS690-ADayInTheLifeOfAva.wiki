@@ -40,7 +40,7 @@ Add flight options with:
 
 Mark a flight as selected to include it in the plan
 
-Update price will automatically update "last checked"
+Updating price or URL will automatically update "last checked"
 
 Note that the intent was to have flights associated with the stay that is the flights destination. So flights from SFO (San Francisco airport) to NRT (Narita airport in Tokyo) would be kept under a stay for Tokyo.
 
@@ -53,6 +53,8 @@ Add lodging options with:
 * optional price
 
 Mark selected lodging to include in budget
+
+Updating price or URL will automatically update "last checked"
 
 ### Budgeting
 
@@ -115,10 +117,10 @@ By default, trips will trigger a warning if a budget is set and then exceeded (b
 ![tp1 1-bookmarks_menu](https://github.com/user-attachments/assets/3dbb2ff2-9b43-4183-9f52-b487b61dc4f0)
 
 #### Flights Menu
-![tp1 1-flights_menu](https://github.com/user-attachments/assets/c548f893-da78-4285-a072-6f884a7097ba)
+![tp1 1-flights_menu](https://github.com/user-attachments/assets/98caa39e-5bc6-4799-9cda-eaa4e249e721)
 
 #### Lodging Menu
-![tp1 1-lodging_menu](https://github.com/user-attachments/assets/8c4e15af-74b2-418d-879c-8fc74564fea8)
+![tp1 1-lodging_menu](https://github.com/user-attachments/assets/cf8506b1-1d8c-4c0e-b7c3-3e18244415fa)
 
 #### Budget Warning
 <img width="1384" height="628" alt="Budget Warning Example" src="https://github.com/user-attachments/assets/48ed64cc-264e-4fe6-83d4-f653da1ca11c" />
