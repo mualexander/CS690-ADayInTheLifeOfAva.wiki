@@ -1,7 +1,7 @@
 # Deployment Document
-## Release v2.0
+## Release v3.0
 ### Download
-The current release of the travel planning application can be downloaded [here](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/releases/tag/v2_0
+The current release of the travel planning application can be downloaded [here](https://github.com/mualexander/CS690-ADayInTheLifeOfAva/releases/tag/v3_0
 ), under the "Assets" section.
 
 There is a zip file with all of the files needed for this release if you choose not to clone and build from the repository.
