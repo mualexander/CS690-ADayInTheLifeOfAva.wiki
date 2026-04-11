@@ -50,6 +50,8 @@ Add lodging options with:
 * URL
 * property name
 * dates
+* optional neighborhood
+* optional rating
 * optional price
 
 Mark selected lodging to include in budget
