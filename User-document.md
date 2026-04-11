@@ -95,6 +95,9 @@ For example, to enter February 3rd, 2026, one would use:
 
 Also note that a space is used to separate the date and the time (not a "T" as in ISO 8601).
 
+### Notes on Budget Warnings
+By default, trips will trigger a warning if a budget is set and then exceeded (by selecting flights, hotels, and expenses). This can be warning can be turned off and on through the Trip menu or when the warning is displayed, the user can choose to just Close the warning or to disable budget warnings for that trip.
+
 ### Screenshots
 #### Main Menu
 ![tp1 1-main_menu](https://github.com/user-attachments/assets/e16a727e-eff9-45ee-a1a0-a91f2e1c0688)
@@ -119,7 +122,6 @@ Also note that a space is used to separate the date and the time (not a "T" as i
 
 #### Budget Warning
 <img width="1384" height="628" alt="Budget Warning Example" src="https://github.com/user-attachments/assets/48ed64cc-264e-4fe6-83d4-f653da1ca11c" />
-If your trip goes over the allocated budget, you will get a warning like this with the option to Close the warning or to disable over-budgeet warnings for this trip in the future.
 
 ### Running Tests
 ```
