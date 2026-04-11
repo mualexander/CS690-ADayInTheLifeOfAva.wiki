@@ -42,6 +42,8 @@ Mark a flight as selected to include it in the plan
 
 Updating price or URL will automatically update "last checked"
 
+To open a link press "Cntrl" and left click "↗ Open"
+
 Note that the intent was to have flights associated with the stay that is the flights destination. So flights from SFO (San Francisco airport) to NRT (Narita airport in Tokyo) would be kept under a stay for Tokyo.
 
 ### Lodging Options
@@ -57,6 +59,8 @@ Add lodging options with:
 Mark selected lodging to include in budget
 
 Updating price or URL will automatically update "last checked"
+
+To open a link press "Cntrl" and left click "↗ Open"
 
 ### Budgeting
 
