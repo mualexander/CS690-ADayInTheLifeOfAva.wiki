@@ -96,7 +96,7 @@ For example, to enter February 3rd, 2026, one would use:
 Also note that a space is used to separate the date and the time (not a "T" as in ISO 8601).
 
 ### Notes on Budget Warnings
-By default, trips will trigger a warning if a budget is set and then exceeded (by selecting flights, hotels, and expenses). This can be warning can be turned off and on through the Trip menu or when the warning is displayed, the user can choose to just Close the warning or to disable budget warnings for that trip.
+By default, trips will trigger a warning if a budget is set and then exceeded (by selecting flights, lodging, and expenses). This can be warning can be turned off and on through the Trip menu or when the warning is displayed, the user can choose to just Close the warning or to disable budget warnings for that trip.
 
 ### Screenshots
 #### Main Menu
