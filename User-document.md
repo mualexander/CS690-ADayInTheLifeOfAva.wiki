@@ -117,6 +117,9 @@ Also note that a space is used to separate the date and the time (not a "T" as i
 #### Lodging Menu
 ![tp1 1-lodging_menu](https://github.com/user-attachments/assets/8c4e15af-74b2-418d-879c-8fc74564fea8)
 
+#### Budget Warning
+<img width="1384" height="628" alt="Budget Warning Example" src="https://github.com/user-attachments/assets/48ed64cc-264e-4fe6-83d4-f653da1ca11c" />
+If your trip goes over the allocated budget, you will get a warning like this with the option to Close the warning or to disable over-budgeet warnings for this trip in the future.
 
 ### Running Tests
 ```
