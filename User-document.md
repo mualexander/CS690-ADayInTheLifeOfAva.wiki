@@ -69,6 +69,12 @@ Displayed at:
 * Stay level
 * Trip level
 
+#### Trip Budget Warnings
+By default, trips will trigger a warning if a budget is set and then exceeded (by selecting flights, lodging, and expenses). This can be warning can be turned off and on through the Trip menu or when the warning is displayed, the user can choose to just Close the warning or to disable budget warnings for that trip.
+
+### Bookmark Lookup By Tag
+Bookmarks are entered at the stay level, howveer, they can be searched across trips at the main menu by looking up their tags.
+
 ### Notes on Selection
 
 "Select" for flight and lodging options mark them for inclusing in the trip budget.
@@ -97,12 +103,9 @@ For example, to enter February 3rd, 2026, one would use:
 
 Also note that a space is used to separate the date and the time (not a "T" as in ISO 8601).
 
-### Notes on Budget Warnings
-By default, trips will trigger a warning if a budget is set and then exceeded (by selecting flights, lodging, and expenses). This can be warning can be turned off and on through the Trip menu or when the warning is displayed, the user can choose to just Close the warning or to disable budget warnings for that trip.
-
 ### Screenshots
 #### Main Menu
-![tp1 1-main_menu](https://github.com/user-attachments/assets/e16a727e-eff9-45ee-a1a0-a91f2e1c0688)
+![tp1 1-main_menu](https://github.com/user-attachments/assets/95955526-651a-4b44-9df1-bf7141515447)
 
 #### Trip Menu
 ![tp1 1-trip_menu](https://github.com/user-attachments/assets/ec2b7f96-ad44-4c8f-a511-7d6879110e0b)
@@ -124,6 +127,13 @@ By default, trips will trigger a warning if a budget is set and then exceeded (b
 
 #### Budget Warning
 <img width="1384" height="628" alt="Budget Warning Example" src="https://github.com/user-attachments/assets/48ed64cc-264e-4fe6-83d4-f653da1ca11c" />
+
+#### Bookmark Tag Menu
+<img width="1249" height="628" alt="cs690_tags2" src="https://github.com/user-attachments/assets/c59bf574-c973-48b5-b263-c2b8d9025d1c" />
+
+#### Bookmark List by Tag
+<img width="1249" height="628" alt="cs690_tags3" src="https://github.com/user-attachments/assets/0d1484f9-0868-4ad2-9153-6c07cb8b45a8" />
+
 
 ### Running Tests
 ```
