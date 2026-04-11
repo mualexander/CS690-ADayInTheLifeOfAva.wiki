@@ -105,6 +105,12 @@ For example, to enter February 3rd, 2026, one would use:
 
 Also note that a space is used to separate the date and the time (not a "T" as in ISO 8601).
 
+### Notes on Trip Settings
+
+Home Airport Code, Currency, and Traveler Count can be optionally set at on a Trip.
+
+Doing so will provide a default value for Flights and will also show a price per passenger.
+
 ### Screenshots
 #### Main Menu
 ![tp1 1-main_menu](https://github.com/user-attachments/assets/95955526-651a-4b44-9df1-bf7141515447)
